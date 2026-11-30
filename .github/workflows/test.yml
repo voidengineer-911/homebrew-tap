@@ -13,7 +13,7 @@ jobs:
     runs-on: ${{ matrix.os }}
     timeout-minutes: 15
     steps:
-      - uses: Homebrew/actions/setup-homebrew@master
+      - uses: Homebrew/actions/setup-homebrew@main
       - run: brew install voidengineer-911/tap/mypovonai-claude-kit
       - run: kit --version
       - run: brew test voidengineer-911/tap/mypovonai-claude-kit
