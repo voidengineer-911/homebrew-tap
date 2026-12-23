@@ -1,8 +1,8 @@
 class MypovonaiClaudeKit < Formula
   desc "Guard rails and disk-cheap worktrees for Claude Code"
   homepage "https://github.com/voidengineer-911/mypovonai-claude-kit"
-  url "https://github.com/voidengineer-911/mypovonai-claude-kit/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "59685f580ad57353eb244c1942336b2805315bf8d5f753a8fe05c5bfcf182763"
+  url "https://github.com/voidengineer-911/mypovonai-claude-kit/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "5c6d7227c285a5c5c2d6466cdd11008d006a907791388619f23010724afbc8d4"
   license "MIT"
 
   uses_from_macos "python"
@@ -25,6 +25,6 @@ class MypovonaiClaudeKit < Formula
   end
 
   test do
-    assert_match "kit 0.1.0", shell_output("#{bin}/kit --version")
+    assert_match "kit 0.2.0", shell_output("#{bin}/kit --version")
   end
 end
